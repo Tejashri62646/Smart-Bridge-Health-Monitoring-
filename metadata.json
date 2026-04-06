@@ -1,0 +1,5 @@
+{
+  "name": "Smart Bridge Health Monitor",
+  "description": "A modern IoT dashboard for structural health and safety monitoring of bridges, featuring real-time sensor data and alerts.",
+  "requestFramePermissions": []
+}
