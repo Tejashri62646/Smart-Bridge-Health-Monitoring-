@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Bridge Monitoring Dashboard - Local Setup Guide
 
 This guide will help you run the **Smart Bridge Structural Health Monitoring Dashboard** on your local machine using VS Code.
@@ -54,3 +55,6 @@ To send real data from your sensors to this dashboard:
 1.  Use the **Firebase ESP8266 Client** library in your Arduino IDE.
 2.  Send data to the `/sensors` path in your Realtime Database.
 3.  The dashboard will update automatically!
+=======
+# Smart-Bridge-Health-Monitoring-
+>>>>>>> 1ab850c42c3da77011bb2a48654593a724d782e5
